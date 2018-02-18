@@ -1,0 +1,30 @@
+[[File:Lrmd.png|thumb|left|200x200px]]
+==Sveiki atvykę į LRMD žinyną!==
+
+Lietuvos radijo mėgėjų draugija šiame žinyne talpina atsakymus į populiariausius radijo mėgėjų klausimus [http://www.konf.lt/thread.php?group=lt.konferencijos.radio&sname=radio el. pašto konferencijoje].
+
+Pasirinkite dominančią temą žemiau arba pasinaudokite paieškos funkciją.
+*Transiveriai, radijo aparatai: [[Kenwood TS590]]; [[R323 (rusiškas imtuvas)]], [[SP5DDJ]]
+* Antenos: TB: [[160m]] [[80m]] [[40m]] [[30m]] [[20m]] [[17m]] [[15m]] [[12m]] [[10m]]; UTB: [[6m]] [[4m]] [[2m]] [[70cm]] [[23cm]] [[13cm]]
+* Stiprintuvai: [[Expert Amps USA]]
+* Įrenginiai: [[Viršįtampių ribotuvai]]
+* QSL paslaugos: [[LY3UV QSL]]
+* LRMD [http://foto.qrz.lt/main.php nuotraukų galerija], trafikų įrašai: [http://qrz.lt/svyturys/failai/TRAFIKO%20IRASAI/ RK "Švyturys"], [http://1drv.ms/1j8Rn4w iš Kauno]
+* Radijo mėgėjiškos programos: [[Virgo]], [[MSHV]]
+* Apie SDR: [http://websdr.ewi.utwente.nl:8901/m.html Mobilus SDR], [http://websdr.ewi.utwente.nl:8901/fullday/ Paskutinės 24val SDR]
+* RRT: [[Leidimo pratęsimas]]
+* Konstrukcijos: [[Anodinės įtampos komutavimas]]
+** [http://www.qrz.lt/ly2bok/Konstrukcijos/Konstr%20turinys.htm LY2BOK]: [http://www.qrz.lt/ly2bok/Konstrukcijos/PAmcHF%20inet/mcHF%20%20PA.htm 100W mcHF PA], [http://www.qrz.lt/ly2bok/Konstrukcijos/SDRmcHF/sdr%20mchf%20transiveris.htm Mini QRP SDR mcHF], [http://www.qrz.lt/ly2bok/Konstrukcijos/Konstr%20turinys.htm daugiau...]
+** [http://www.ly5rj.blogspot.com LY5RJ]: [http://www.ly5rj.blogspot.lt/2015/12/iranga-paralono-figuriniam-pjaustymui.html Įranga paralono pjaustymui], [http://www.ly5rj.blogspot.lt/2015/12/atx-power-supply-tester.html ATX psu tester],  [http://www.ly5rj.blogspot.lt/2015/12/priedelis-prie-nwt-7-konturu-kokybei.html Priedėlis NWT-7 kontūrams], [http://www.ly5rj.blogspot.com daugiau ...]
+
+==Paskutiniai pakeitimai==
+
+<activityfeed></activityfeed>
+
+<mainpage-leftcolumn-start />
+
+<mainpage-endcolumn />
+
+<mainpage-rightcolumn-start />
+
+<mainpage-endcolumn />[[Category:Browse]]
